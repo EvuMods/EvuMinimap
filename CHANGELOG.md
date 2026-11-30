@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.7](https://github.com/EvuMods/EvuMinimap/compare/v0.2.6...v0.2.7) (2026-11-30)
+
+
+### Bug Fixes
+
+* rebuild against Valheim 27032955 ([80d0f0f](https://github.com/EvuMods/EvuMinimap/commit/80d0f0fc110bdea5037d7916437b5aab874508e3))
+
 ## [0.2.6](https://github.com/EvuMods/EvuMinimap/compare/v0.2.5...v0.2.6) (2026-11-26)
 
 
